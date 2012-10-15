@@ -1,1 +1,8 @@
-Welcome to the public_activity wiki!
+## Getting started
+
+The latest instructions for setting up public_activity are [here](https://github.com/pokonski/public_activity#first-time-setup)
+
+
+## How-to's
+
+* [[How to] Set the Activity's owner to current_user by default](https://github.com/pokonski/public_activity/wiki/%5BHow-to%5D-Set-the-Activity's-owner-to-current_user-by-default)
