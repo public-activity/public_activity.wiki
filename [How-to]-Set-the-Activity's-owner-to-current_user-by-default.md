@@ -8,7 +8,7 @@ You can set up a default value for `:owner` by doing this:
   end
   ```
 
-2. Use Proc in :owner attribute for `tracked` class method in your desired model. For example:
+2. Use Proc in `:owner` attribute for `tracked` class method in your desired model. For example:
 
   ```ruby
   class Article < ActiveRecord::Base
