@@ -17,4 +17,4 @@ You can set up a default value for `:owner` by doing this:
   ```
 
 
-*Note:* `current_user` applies to Devise, if you are using a different authentication gem or your own code, change the `current_user` to a variable you use.
+*Note:* `current_user` applies to Devise, if you are using a different authentication gem or your own code, change the `current_user` to a method you use.
