@@ -1,4 +1,4 @@
-If you need to disable tracking temporarily, for example in tests or `db/seeds.rb` then you can use `PublicActivity.enabled=` method like below:
+If you need to disable tracking temporarily, for example in tests or `db/seeds.rb` then you can use `PublicActivity.enabled=` attribute like below:
 
 ```ruby
 # Disable p_a globally
