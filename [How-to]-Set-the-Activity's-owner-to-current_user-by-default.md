@@ -12,7 +12,7 @@ You can set up a default value for `:owner` by doing this:
 
   ```ruby
   class Article < ActiveRecord::Base
-    tracked :owner => proc { |controller, model| controller.current_user }
+    tracked owner: -> { |controller, model| controller.current_user }
   end
   ```
 
