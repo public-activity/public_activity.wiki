@@ -24,7 +24,7 @@ If you're using ActiveRecord, you will also need to provide a migration to add t
 class AddNonstandardToActivities < ActiveRecord::Migration
   def change
     change_table :activities do |t|
-      t.string :nonstandard
+      t.string :custom_field
     end
   end
 end
