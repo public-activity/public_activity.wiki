@@ -13,6 +13,8 @@ PublicActivity::Activity.class_eval do
 end
 ```
 
+place this code under app/models/activity.rb, you have to create it first.
+
 To be able to assign to that field, we need to move it to the mass assignment sanitizer's whitelist.
 
 ## Migration
