@@ -21,7 +21,7 @@ To be able to assign to that field, we need to move it to the mass assignment sa
 If you're using ActiveRecord, you will also need to provide a migration to add the actual field to the `Activity`. Taken from [our tests][tests-migration]:
 
 ```ruby
-class AddNonstandardToActivities < ActiveRecord::Migration
+class AddCustomFieldToActivities < ActiveRecord::Migration
   def change
     change_table :activities do |t|
       t.string :custom_field
@@ -31,7 +31,7 @@ end
 ```
 
 # Assigning custom fields
-Assigning is done by the same methods that you use for normal parameters: `#tracked`, `#create_activity`, `#activity`. You can just pass the name of your custom variable and assign it's value. Even better, you can pass it to `#tracked` to tell us how to harvest your data for custom fields so we can do that for you.
+Assigning is done by the same methods that you use for normal parameters: `#tracked`, `#create_activity`, `#activity`. You can just pass the name of your custom variable and assign its value. Even better, you can pass it to `#tracked` to tell us how to harvest your data for custom fields so we can do that for you.
 
 ```ruby
 class Article < ActiveRecord::Base
