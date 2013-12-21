@@ -5,6 +5,8 @@
 Besides the few fields that every Activity has (`key;owner;recipient;trackable;parameters`), you can also set custom fields. This could be very beneficial, as `parameters` are a serialized hash, which cannot be queried easily from the database. That being said, use custom fields when you know that you will set them very often and search by them (don't forget database indexes :) ).
 
 # Setup
+**Skip this step if you are using ActiveRecord and Rails 4**
+
 The first step is similar in every ORM available:
 
 ```ruby
