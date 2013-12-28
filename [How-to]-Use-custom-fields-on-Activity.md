@@ -1,5 +1,3 @@
-**THIS PAGE TARGETS THE 1.0+ VERSIONS, THIS FEATURE IS NOT AVAILABLE PRIOR TO THAT VERSION**
-
 ***
 
 Besides the few fields that every Activity has (`key;owner;recipient;trackable;parameters`), you can also set custom fields. This could be very beneficial, as `parameters` are a serialized hash, which cannot be queried easily from the database. That being said, use custom fields when you know that you will set them very often and search by them (don't forget database indexes :) ).
