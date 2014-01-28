@@ -4,8 +4,9 @@ Besides the few fields that every Activity has (`key`, `owner`, `recipient`, `tr
 
 # Setup
 **Skip this step if you are using ActiveRecord in Rails 4**
+**Skip this step if you are using Mongoid**
 
-The first step is similar in every ORM available:
+The first step is similar in every ORM available (except mongoid):
 
 ```ruby
 PublicActivity::Activity.class_eval do
