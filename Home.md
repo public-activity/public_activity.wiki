@@ -4,7 +4,8 @@ The latest instructions for setting up public_activity are [here](https://github
 
 ## Issues
 
-* [[MySQL]] UTF-8 encoding issues](https://github.com/pokonski/public_activity/wiki/MySQL-UTF-8-Encoding-issues)
+* [MySQL UTF-8 encoding issues](https://github.com/pokonski/public_activity/wiki/MySQL-UTF-8-Encoding-issues)
+
 ## How-to's
 * [[How to] Change table name for activities](https://github.com/pokonski/public_activity/wiki/%5BHow-to%5D-Change-table-name-for-activities)
 * [[How to] Set the Activity's owner to current_user by default](https://github.com/pokonski/public_activity/wiki/%5BHow-to%5D-Set-the-Activity's-owner-to-current_user-by-default)
