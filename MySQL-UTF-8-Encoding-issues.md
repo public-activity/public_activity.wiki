@@ -17,3 +17,14 @@ To fix this, we need the _type columns or the indexes to shorter. What I did is 
 
 
 Source: https://github.com/pokonski/public_activity/issues/218
+
+## Update
+Don't just rely on the above for guidance. There's now a lot of reference material regarding converting to `mb4`. If you use MySQL 5.7 or greater you don't have to muddle with the index lengths anymore as you can convert to the `DYNAMIC` row format that allows you to store longer keys without trouble. Here's some gists for the migration process:
+
+https://gist.github.com/tjh/1711329
+
+and a handy guide:
+
+https://railsmachine.com/articles/2017/05/19/converting-a-rails-database-to-utf8mb4.html
+
+**NOTE!** Read everything thoroughly before you start out on your adventure! Do backups, and all that :)
